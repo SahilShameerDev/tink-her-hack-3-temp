@@ -5,6 +5,7 @@ import time
 from plyer import notification
 
 app = Flask(__name__)
+#oru msg
 
 # Global variables to store notification intervals and data
 WATER_INTERVAL = 3600  # 1 hour in seconds
